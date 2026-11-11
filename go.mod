@@ -1,6 +1,6 @@
 module github.com/GPA-Gruppo-Progetti-Avanzati-SRL/go-core-auth
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/GPA-Gruppo-Progetti-Avanzati-SRL/go-core-api v0.0.24-0.20261030174803-7839c4581570
